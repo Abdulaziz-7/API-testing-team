@@ -5,14 +5,14 @@ meta {
 }
 
 post {
-  url: {{baseURL}}/?apikey=2d7f5595&t=inception
+  url: {{baseURL}}/?apikey=2d7f5595&t=inc
   body: json
   auth: inherit
 }
 
 params:query {
   apikey: 2d7f5595
-  t: inception
+  t: inc
 }
 
 headers {
@@ -20,11 +20,12 @@ headers {
 }
 
 body:json {
-  {"title": "Inception Review", "body": "Amazing movie with mind-bending plot!", "movieId": "tt1375666", "rating": 9, "userId": 1}
+  {"title": "Inception Review", "body": "Amazing movie with mind-bending plot!", "movieId": "tt1375666", "rating": 9, 
 }
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {

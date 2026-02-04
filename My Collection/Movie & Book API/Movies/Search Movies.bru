@@ -5,18 +5,18 @@ meta {
 }
 
 get {
-  url: {{baseURL}}/?apikey=1234&s=batman
+  url: {{baseURL}}/?apikey=
   body: none
   auth: inherit
 }
 
 params:query {
-  apikey: {{apikey}}
-  s: batman
+  apikey: 
 }
 
 settings {
   encodeUrl: true
+  timeout: 0
 }
 
 docs {
