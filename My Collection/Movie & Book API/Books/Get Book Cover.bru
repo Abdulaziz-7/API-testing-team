@@ -1,0 +1,19 @@
+meta {
+  name: Get Book Cover
+  type: http
+  seq: 4
+}
+
+get {
+  url: https://covers.openlibrary.org/b/isbn/9780140328721-M.jpg
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Retrieve a book cover image by ISBN. The URL format includes the ISBN and size suffix: S (small), M (medium), or L (large). Returns the cover image directly as a JPEG file.
+}

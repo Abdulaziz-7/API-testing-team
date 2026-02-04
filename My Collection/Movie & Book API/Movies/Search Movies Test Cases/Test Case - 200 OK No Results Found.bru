@@ -1,0 +1,24 @@
+meta {
+  name: Test Case - 200 OK No Results Found
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://www.omdbapi.com/?apikey={{apikey}}&s=xyznonexistentmovie12345
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+  s: xyznonexistentmovie12345
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl -X GET "https://www.omdbapi.com/?apikey={{apikey}}&s=xyznonexistentmovie12345"
+}

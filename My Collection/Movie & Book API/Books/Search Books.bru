@@ -1,0 +1,23 @@
+meta {
+  name: Search Books
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://openlibrary.org/search.json?q=harry+potter
+  body: none
+  auth: inherit
+}
+
+params:query {
+  q: harry+potter
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Search for books using the Open Library API. The 'q' parameter accepts a search query and returns a list of matching books with details like title, author, publication year, and ISBN.
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Test Case - 401 Invalid API Key
+  type: http
+  seq: 4
+}
+
+get {
+  url: https://www.omdbapi.com/?apikey=invalidkey123&s=Batman
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: invalidkey123
+  s: Batman
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl -X GET "https://www.omdbapi.com/?apikey=invalidkey123&s=Batman"
+}

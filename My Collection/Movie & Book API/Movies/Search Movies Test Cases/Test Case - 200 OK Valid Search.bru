@@ -1,0 +1,24 @@
+meta {
+  name: Test Case - 200 OK Valid Search
+  type: http
+  seq: 1
+}
+
+get {
+  url: https://www.omdbapi.com/?apikey={{apikey}}&s=Batman
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+  s: Batman
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl -X GET "https://www.omdbapi.com/?apikey={{apikey}}&s=Batman"
+}

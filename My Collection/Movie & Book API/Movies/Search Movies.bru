@@ -1,0 +1,24 @@
+meta {
+  name: Search Movies
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseURL}}/?apikey=1234&s=batman
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+  s: batman
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Search for movies by title. The 's' parameter is used to search for movies containing the specified keyword in their title. Returns a list of matching movies with basic information.
+}

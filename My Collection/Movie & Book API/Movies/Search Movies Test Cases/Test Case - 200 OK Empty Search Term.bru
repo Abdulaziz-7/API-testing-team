@@ -1,0 +1,24 @@
+meta {
+  name: Test Case - 200 OK Empty Search Term
+  type: http
+  seq: 5
+}
+
+get {
+  url: https://www.omdbapi.com/?apikey={{apikey}}&s=
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+  s: 
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl -X GET "https://www.omdbapi.com/?apikey={{apikey}}&s="
+}

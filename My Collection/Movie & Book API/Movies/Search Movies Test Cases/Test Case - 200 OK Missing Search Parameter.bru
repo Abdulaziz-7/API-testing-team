@@ -1,0 +1,23 @@
+meta {
+  name: Test Case - 200 OK Missing Search Parameter
+  type: http
+  seq: 3
+}
+
+get {
+  url: https://www.omdbapi.com/?apikey={{apikey}}
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Generated from cURL: curl -X GET "https://www.omdbapi.com/?apikey={{apikey}}"
+}

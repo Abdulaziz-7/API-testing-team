@@ -1,0 +1,32 @@
+meta {
+  name: Add Movie Review
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseURL}}/?apikey=2d7f5595&t=inception
+  body: json
+  auth: inherit
+}
+
+params:query {
+  apikey: 2d7f5595
+  t: inception
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {"title": "Inception Review", "body": "Amazing movie with mind-bending plot!", "movieId": "tt1375666", "rating": 9, "userId": 1}
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Submit a movie review (using JSONPlaceholder as a mock API)
+}

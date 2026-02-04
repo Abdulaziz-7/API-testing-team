@@ -1,0 +1,24 @@
+meta {
+  name: Get Movie Details
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseURL}}/?apikey=%7B%7Bapikey%7D%7D&i=tt0372784
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+  i: tt0372784
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Get detailed information about a specific movie using its IMDb ID. The 'i' parameter accepts an IMDb ID (e.g., tt0372784 for Batman Begins) and returns full movie details including plot, ratings, cast, and more.
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Get Author
+  type: http
+  seq: 3
+}
+
+get {
+  url: https://openlibrary.org/authors/OL23919A.json
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Get author information using the Open Library author ID. Returns details about the author including name, bio, birth date, photos, and links to their works.
+}

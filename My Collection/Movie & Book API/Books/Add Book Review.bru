@@ -1,0 +1,27 @@
+meta {
+  name: Add Book Review
+  type: http
+  seq: 5
+}
+
+post {
+  url: https://jsonplaceholder.typicode.com/posts
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {"title": "Harry Potter Review", "body": "A magical journey that captivates readers of all ages!", "isbn": "9780140328721", "rating": 10, "userId": 1}
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Submit a book review (using JSONPlaceholder as a mock API)
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Get Movie by Title
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseURL}}/?apikey=1234&t=inception
+  body: none
+  auth: inherit
+}
+
+params:query {
+  apikey: {{apikey}}
+  t: inception
+}
+
+settings {
+  encodeUrl: true
+}
+
+docs {
+  Get movie details by exact title match. The 't' parameter searches for a movie with the exact title specified and returns detailed information about the first matching result.
+}
